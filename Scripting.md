@@ -38,7 +38,7 @@
 
 > ℹ️ Try making use of `Print()` and `PrintFull()`. For example `Logger.Log(myArray.Print())` or `Logger.Log(this.PrintFull())`, try it out!
 
-> ℹ️ Please follow the [Projects Code Style](https://github.com/Valks-Games/sankari/blob/main/.github/CODE_STYLE.md)
+> ℹ️ Please follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style)
 
 ## Exporting the Game
 > ℹ️ To suppress the rcedit warning download [rcedit](https://github.com/electron/rcedit/releases) and link the executable to `Godot > Editor > Editor Settings > Export > Windows > Rcedit`
