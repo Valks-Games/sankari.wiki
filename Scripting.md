@@ -25,7 +25,7 @@
 
 4. Place a debug point and press F5 in VS to start debugging
 
-> ℹ️ VSCode can alterinatively be used but it [requires more setup](https://github.com/Valks-Games/sankari/blob/main/.github/VSCODE_SETUP.md) and debugging is very tedious
+> ℹ️ VSCode can alterinatively be used but it [requires more setup](https://github.com/Valks-Games/sankari/wiki/VSCode-Setup) and debugging is very tedious
 
 ## Coding
 [Outdated Documentation](https://github.com/Valks-Games/sankari/wiki/Documentation)  
