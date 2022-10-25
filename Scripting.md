@@ -28,7 +28,7 @@
 > ℹ️ VSCode can alterinatively be used but it [requires more setup](https://github.com/Valks-Games/sankari/blob/main/.github/VSCODE_SETUP.md) and debugging is very tedious
 
 ## Coding
-[Outdated Documentation](https://github.com/Valks-Games/sankari/blob/main/.github/DOCUMENTATION.md)  
+[Outdated Documentation](https://github.com/Valks-Games/sankari/wiki/Documentation)  
 
 > ⚠️ This game makes use of 3 threads (Godot, Server, Client). Do not directly access public variables or methods from these threads to other threads. If you want to communicate between threads please make use of the appropriate `ConcurrentQueue<T>` channels. Violating thread safety can lead to frequent random game crashes with usually no errors in console making these types of issues extremely hard to track down when they start acting up.
 
