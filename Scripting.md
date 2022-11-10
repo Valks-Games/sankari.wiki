@@ -6,4 +6,3 @@ Links of interest
 - [An Introduction to Multiplayer](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)
 - [VS2022 Setup Guide](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup)
 - [VSCode Setup Guide](https://github.com/Valks-Games/sankari/wiki/VSCode-Setup)
-- [General Coding Tips](https://github.com/Valks-Games/sankari/wiki/General-Coding-Tips)
