@@ -1,6 +1,6 @@
 This page is a work in progress, if you have any questions please ask valk#9904 in the Sankari discord.
 
-## An introduction
+## `AutoHostJoin` Property
 Set the linker settings to the following for debugging multiplayer.
 
 ![image](https://user-images.githubusercontent.com/6277739/200938790-5e1e331a-062e-476f-9bfb-59d48521a278.png)
@@ -9,7 +9,11 @@ Set the linker settings to the following for debugging multiplayer.
 
 The `Auto Host Join` option makes it so if the game is launched through the editor a server will be setup on local port and host client will auto connect to this server. If the game is launched through an exported release, a client will auto attempt to join this local host server. The game window titles are updated to make this more clear. If you do not check `Auto Host Join`, you will have to go to the map screen and press `Esc` to open up the "UI Map Menu" which gives you all the buttons needed to host or join a server.
 
+## `UIMapMenu.cs`
+
 The `UIMapMenu.cs` script is located in `Scripts/UI/UIMapMenu.cs`, here you can find functions like `HostGame(...)` and `Join(...)`. This is where all the multiplayer code starts. Note that you will see use of the `Tokens` class here, this is used to create cancellation tokens to cancel networking tasks later down the line. I recommend you look through the code to see how these are used.
+
+## Netcode Scripts Location
 
 All the rest of the multiplayer code (netcode) is located in `Scripts/Netcode`. The main areas of interest are `Scripts/Netcode/Client`, `Scripts/Netcode/Server` and `Scripts/Netcode/Packets`. Note that you will see for e.g. `ENetServer` and `GameServer`. `ENetServer` is the underlying enet implementation and as such all game specific code should go into `GameServer`. Same deal with `ENetClient` and `GameClient`.
 
