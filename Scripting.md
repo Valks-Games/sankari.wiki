@@ -1,9 +1,3 @@
-> ℹ️ Please talk to `valk#9904` through the [Discord](https://discord.gg/5frafxrwwd) whenever you want to work on something
+Welcome to the scripting section of the wiki, there is not much here, that may change in the future, for now if you have any questions or you are going to work on something please talk to me `valk#9904` through the [Sankari Discord](https://discord.gg/5frafxrwwd). All I ask is that you follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style).
 
-> ℹ️ This project has been tested on Windows 10 and Linux. Mac users may have difficulties setting this up
-
-<!--[![GitHub issues by-label](https://img.shields.io/github/issues/Valks-Games/sankari/coding?color=black)](https://github.com/Valks-Games/sankari/issues?q=is%3Aissue+is%3Aopen+label%3Acoding)-->
-
-[Setup VS2022 to work with Godot C#](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup)  
-
-> ℹ️ Please follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style)
+If you are using VS2022, [here is a setup guide for that](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup).
