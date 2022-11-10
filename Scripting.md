@@ -1,4 +1,4 @@
-Welcome to the scripting section of the wiki, there is not much here, that may change in the future, for now if you have any questions or you are going to work on something please talk to me `valk#9904` through the [Sankari Discord](https://discord.gg/5frafxrwwd). All I ask is that you follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style).
+Welcome to the scripting section of the wiki, if you have any questions or you are going to work on something please talk to `valk#9904` through the [Sankari Discord](https://discord.gg/5frafxrwwd). All I ask is that you follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style).
 
 If you are using VS2022, [here is a setup guide for that](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup).
 
