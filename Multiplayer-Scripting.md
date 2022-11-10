@@ -10,6 +10,7 @@ namespace Sankari.Netcode; // do not forget to include this
 // All client packets should start with 'CPacket'
 public class CPacketPlayerData : APacketClient // the class must extend from APacketClient
 {
+    // Use properties to setup data variables here
     public Vector2 Position { get; set; }
     public int Health { get; set; }
     public Dictionary<ushort, byte> RandomData { get; set; } // I could not think of a better name
