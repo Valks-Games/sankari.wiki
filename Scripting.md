@@ -3,6 +3,6 @@ Welcome to the scripting section of the wiki, if you have any questions or you a
 If you are new to Git, I highly recommend you check out [GitHub Desktop App](https://desktop.github.com/), it makes everything so much easier.
 
 Links of interest
-- [An Introduction to the Multiplayer code](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)
+- [An Introduction to the Multiplayer scripts](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)
 - [VS2022 Setup Guide](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup)
 - [VSCode Setup Guide](https://github.com/Valks-Games/sankari/wiki/VSCode-Setup)
