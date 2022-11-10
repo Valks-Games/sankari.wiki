@@ -6,8 +6,4 @@
 
 [Setup VS2022 to work with Godot C#](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup)  
 
-[General Tips](https://github.com/Valks-Games/sankari/wiki/General-Tips)  
-
-[Taking a look at the multiplayer code](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)  
-
 > ℹ️ Please follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style)
