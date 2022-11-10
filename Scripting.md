@@ -8,7 +8,7 @@
 
 [General Tips](https://github.com/Valks-Games/sankari/wiki/General-Tips)  
 
-> ⚠️ This game makes use of 3 threads (Godot, Server, Client). Do not directly access public variables or methods from these threads to other threads. If you want to communicate between threads please make use of the appropriate `ConcurrentQueue<T>` channels. Violating thread safety can lead to frequent random game crashes with usually no errors in console making these types of issues extremely hard to track down when they start acting up.
+[Taking a look at the multiplayer code](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)  
 
 > ℹ️ Please always use `Logger.Log()` over `GD.Print()` as the logger uses a thread safe approach removing the possibility of random game crashes. I noticed that `Logger.Log()` is not great for logging things every frame as it lags behind. So use `GD.Print()` for those scenarios but please remove the call(s) to these in your final PR changes.
 
