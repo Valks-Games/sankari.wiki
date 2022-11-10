@@ -42,13 +42,13 @@ public class CPacketPlayerPosition : APacketClient
 
 	for (int i = 0; i < length; i++)
 	{
-		var key = reader.ReadUShort(); // do not make the mistake of doing reader.ReadShort();
-		var value = reader.ReadByte();
+	    var key = reader.ReadUShort(); // do not make the mistake of doing reader.ReadShort();
+	    var value = reader.ReadByte();
 
-		// do not use RandomData[key] = value; because this encourages duplicates not being handled
-		// if a duplicate is added with RandomData.Add(key, value); the game will crash but this
-		// is what we want as this should be handled accordingly
-		RandomData.Add(key, value); 
+	    // do not use RandomData[key] = value; because this encourages duplicates not being handled
+	    // if a duplicate is added with RandomData.Add(key, value); the game will crash but this
+	    // is what we want as this should be handled accordingly
+	    RandomData.Add(key, value); 
 	}
     }
 
