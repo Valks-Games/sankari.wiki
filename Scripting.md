@@ -7,4 +7,3 @@ Links of interest
 - [VS2022 Setup Guide](https://github.com/Valks-Games/sankari/wiki/VS2022-Setup)
 - [VSCode Setup Guide](https://github.com/Valks-Games/sankari/wiki/VSCode-Setup)
 - [General Coding Tips](https://github.com/Valks-Games/sankari/wiki/General-Coding-Tips)
-- [Outdated Documentation (not being maintained anymore)](https://github.com/Valks-Games/sankari/wiki/Documentation)
