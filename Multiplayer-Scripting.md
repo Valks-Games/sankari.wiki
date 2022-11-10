@@ -69,6 +69,8 @@ public class CPacketPlayerData : APacketClient // the class must extend from APa
 }
 ```
 
+Send the client packet to the server
+
 ```cs
 // The following code is thread-safe, it can be executed from anywhere or in this case from the player script
 // You will need to create the ClientPacketOpcode.PlayerData enum value in the ClientPacketOpcode enum
