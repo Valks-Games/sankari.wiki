@@ -1,6 +1,6 @@
 > ℹ️ Please talk to `valk#9904` through the [Discord](https://discord.gg/5frafxrwwd) whenever you want to work on something
 
-> ℹ️ This project has been tested only on Windows 10, as such if you are on a Mac or Linux OS you may experience difficulties getting this to work
+> ℹ️ This project has been tested on Windows 10 and Linux. Mac users may have difficulties setting this up
 
 [![GitHub issues by-label](https://img.shields.io/github/issues/Valks-Games/sankari/coding?color=black)](https://github.com/Valks-Games/sankari/issues?q=is%3Aissue+is%3Aopen+label%3Acoding)
 
