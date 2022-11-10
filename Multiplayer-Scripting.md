@@ -22,11 +22,7 @@ Lets talk about packets. Packets are how data is sent over the network. Each pac
 
 There are many methods you can use to send packets from the server to clients. These methods can be found in ENetServer.
 
-![image](https://user-images.githubusercontent.com/6277739/200941101-b89a1e9d-c482-4617-8e81-b81f525238ef.png)
-
 There are only 2 methods for clients to send packets to the server.
-
-![image](https://user-images.githubusercontent.com/6277739/200941293-197d779e-0d46-4027-9db3-1f6ac0dbf075.png)
 
 ## Thread Safety
 
