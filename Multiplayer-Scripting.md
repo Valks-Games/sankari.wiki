@@ -1,4 +1,4 @@
-This page is a work in progress, if you have any questions please ask valk#9904 in the Sankari discord.
+**This page is a work in progress**
 
 ## `AutoHostJoin` Property
 Set the linker settings to the following for debugging multiplayer.
