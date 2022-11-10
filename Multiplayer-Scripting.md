@@ -236,6 +236,26 @@ Net.Server.SendToEveryoneButHost(ServerPacketOpcode.GameInfo, new SPacketGameInf
 });
 ```
 
+Send the server packet to a specific client specified by `peer`
+```cs
+server.Send(ServerPacketOpcode.GameInfo, new SPacketGameInfo
+{
+    ServerGameInfo = ServerGameInfo.PlayersOnServer,
+    Usernames = server.Players.ToDictionary(x => x.Key, x => x.Value.Username)
+}, peer);
+```
+
+Send the server packet to everyone but a specific client specified by peer ID
+```cs
+SendToOtherPlayers(netEvent.Peer.ID, ServerPacketOpcode.GameInfo, new SPacketGameInfo
+{
+    ServerGameInfo = ServerGameInfo.PlayerJoinLeave,
+    Username = username,
+    Joining = false,
+    Id = (byte)netEvent.Peer.ID
+});
+```
+
 ## `AutoHostJoin` Property
 Set the linker settings to the following for debugging multiplayer.
 
