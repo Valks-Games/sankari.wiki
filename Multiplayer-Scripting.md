@@ -2,13 +2,13 @@
 
 ## Sending a Packet from the Client to the Server
 ```cs
-namespace Sankari.Netcode;
+namespace Sankari.Netcode; // do not forget to include this
 
-public class CPacketPlayerPosition : APacketClient
+public class CPacketPlayerData : APacketClient // the class must extend from APacketClient
 {
     public Vector2 Position { get; set; }
     public int Health { get; set; }
-    public Dictionary<ushort, byte> RandomData { get; set; }
+    public Dictionary<ushort, byte> RandomData { get; set; } // I could not think of a better name
 
     public override void Write(PacketWriter writer)
     {
@@ -63,6 +63,16 @@ public class CPacketPlayerPosition : APacketClient
 	player.RandomData = RandomData;
     }
 }
+```
+
+```cs
+// The following code is thread-safe, it can be executed from anywhere or in this case from the player script
+Net.Client.Send(ClientPacketOpcode.PlayerPosition, new CPacketPlayerPosition
+{
+    Position = PlayerPosition,
+    Health = PlayerHealth,
+    RandomData = PlayerRandomData
+});
 ```
 
 ## `AutoHostJoin` Property
