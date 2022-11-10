@@ -71,7 +71,9 @@ public class CPacketPlayerData : APacketClient // the class must extend from APa
 
 ```cs
 // The following code is thread-safe, it can be executed from anywhere or in this case from the player script
-Net.Client.Send(ClientPacketOpcode.PlayerPosition, new CPacketPlayerPosition
+// You will need to create the ClientPacketOpcode.PlayerData enum value in the ClientPacketOpcode enum
+// All netcode opcode enums are located in Scripts/Netcode/_Opcodes.cs
+Net.Client.Send(ClientPacketOpcode.PlayerData, new CPacketPlayerPosition
 {
     Position = PlayerPosition,
     Health = PlayerHealth,
