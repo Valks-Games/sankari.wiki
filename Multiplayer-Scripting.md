@@ -227,6 +227,15 @@ public class SPacketGameInfo : APacketServer
 }
 ```
 
+Send the server packet to all clients but the host
+```cs
+Net.Server.SendToEveryoneButHost(ServerPacketOpcode.GameInfo, new SPacketGameInfo
+{
+        ServerGameInfo = ServerGameInfo.StartLevel,
+	LevelName = LevelManager.CurrentLevel
+});
+```
+
 ## `AutoHostJoin` Property
 Set the linker settings to the following for debugging multiplayer.
 
