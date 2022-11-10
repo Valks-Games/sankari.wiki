@@ -1,3 +1,5 @@
+This page is a work in progress, if you have any questions please ask valk#9904 in the Sankari discord.
+
 ## An introduction
 The last time I looked at the multiplayer code was a while ago for sure, so that is why I am opening this issue. To document everything so others can follow along.
 
