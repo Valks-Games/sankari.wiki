@@ -10,6 +10,4 @@
 
 [Taking a look at the multiplayer code](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)  
 
-> ℹ️ Please always use `Logger.Log()` over `GD.Print()` as the logger uses a thread safe approach removing the possibility of random game crashes. I noticed that `Logger.Log()` is not great for logging things every frame as it lags behind. So use `GD.Print()` for those scenarios but please remove the call(s) to these in your final PR changes.
-
 > ℹ️ Please follow the [Projects Code Style](https://github.com/Valks-Games/sankari/wiki/Code-Style)
