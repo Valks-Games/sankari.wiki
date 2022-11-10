@@ -21,8 +21,8 @@ public class CPacketPlayerPosition : APacketClient
 
 	foreach (var element in RandomData)
 	{
-		writer.Write((ushort)element.Key); // sometimes it helps to cast for readability
-		writer.Write((byte)element.Value);
+	    writer.Write((ushort)element.Key); // sometimes it helps to cast for readability
+	    writer.Write((byte)element.Value);
 	}
     }
 
