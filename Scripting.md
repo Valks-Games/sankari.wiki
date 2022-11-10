@@ -5,6 +5,7 @@ If you are using VS2022, [here is a setup guide for that](https://github.com/Val
 If you are new to Git, I highly recommend you check out [GitHub Desktop App](https://desktop.github.com/), it makes everything so much easier.
 
 Links of interest
-- [General Coding Tips](https://github.com/Valks-Games/sankari/wiki/General-Coding-Tips)
 - [An Introduction to Multiplayer](https://github.com/Valks-Games/sankari/wiki/Multiplayer-Scripting)
 - [VSCode Setup Guide](https://github.com/Valks-Games/sankari/wiki/VSCode-Setup)
+- [General Coding Tips](https://github.com/Valks-Games/sankari/wiki/General-Coding-Tips)
+- [Outdated Documentation (not being maintained anymore)](https://github.com/Valks-Games/sankari/wiki/Documentation)
