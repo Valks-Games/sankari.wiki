@@ -1,6 +1,6 @@
 **This page is a work in progress**
 
-## Sending Packet from Client to Server
+## Sending a Packet from the Client to the Server
 ```cs
 namespace Sankari.Netcode;
 
