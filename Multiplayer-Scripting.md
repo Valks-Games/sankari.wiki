@@ -1,9 +1,13 @@
 **This page is a work in progress**
 
 ## Sending a Packet from the Client to the Server
+
+Create a new packet class in `Scripts/Netcode/Packets`
+
 ```cs
 namespace Sankari.Netcode; // do not forget to include this
 
+// All client packets should start with 'CPacket'
 public class CPacketPlayerData : APacketClient // the class must extend from APacketClient
 {
     public Vector2 Position { get; set; }
