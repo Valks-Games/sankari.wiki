@@ -4,7 +4,7 @@ Welcome to the scripting section of the wiki, if you have any questions or you a
 If you are new to Git, I highly recommend you check out [GitHub Desktop App](https://desktop.github.com/), it makes everything so much easier.
 
 ## Some notes about the codebase
-- `OtherPlayer.cs` will be used for displaying the other clients on the screen
+- `OtherPlayer.cs` will eventually be used for displaying the other clients on the screen
 - `Entity.cs` is the "static" / "non-moving" version of `MovingEntity.cs` (currently `Entity.cs` is not being used anywhere)
 - Each `MovingEntity` can have `Animation` and `Command` scripts, this is to help increase readability
 
