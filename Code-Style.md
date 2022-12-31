@@ -21,7 +21,7 @@
 ## Example of code
 Before
 ```cs
-if(x*(2*z))==3{
+if((x*(2*z))==3){
     foo(a,b,c);
     bar();
 }
@@ -31,7 +31,7 @@ return 1;
 
 After
 ```cs
-if (x * 2 * z) == 3 
+if ((x * 2 * z) == 3) 
 {
     foo(a, b, c);
     bar();
