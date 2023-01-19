@@ -36,13 +36,14 @@ return 1;
 
 After
 ```cs
+// notice how everything is nicely spaced out
 if ((x * 2 * z) == 3) 
 {
     foo(a, b, c);
     bar();
 }
 
-if (x == 0.5f)
+if (x == 0.5f) // use f instead of (float)
     z = 4;
 
 return 1;
