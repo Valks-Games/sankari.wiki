@@ -11,9 +11,8 @@
 
 ### Readability
 - Try to add comments to all the new things you add, not everyone will understand what you did!
-- Favor readability over everything else, space out the code, consider using `=>`, and do not use `new()` if it makes the code look cryptic
+- Favor readability over everything else, space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 - Use `var` everywhere unless there is a good reason not to
-- All abstract classes start with a capital `A`
 
 ## Example of code
 Before
@@ -44,10 +43,14 @@ return 1;
 - Please set `Tab Size` to `4` and `End of Line Sequence` to `CRLF` *(if you do not do this then you may accidentially change every single line in the project making it extremely difficult to find what you changed and solve merge conflicts)*
 
 ### The Order of Things
-- All `static` members should go to the very top of the class  
-- `_Ready()` `_Process()` functions should be at the top, all user-defined functions go below
-- All private methods should go below public methods
-- All Godot signal methods should go to the very bottom of the class
+The order things in a class starting from top to bottom *(#1 being the very top)*
+
+1. `static` members
+2. `_Ready()` `_Process()`
+3. User defined functions
+    - Public functions
+    - Private functions
+4. Godot signal functions
 
 ### GitHub
 - Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file.
