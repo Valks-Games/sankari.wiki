@@ -53,13 +53,7 @@ The order things in a class starting from top to bottom *(#1 being the very top)
 4. Godot signal functions
 
 ### GitHub
-- Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file.
+- Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file. For example try to separate all indentation edits in their own commit and have the meaningful changes in another commit.
 
 ### Comments
 - Do not use the words "you", "we", "I". For e.g. instead of "We prioritize input up for vertical dashing", say "Prioritize input up for vertical dashing"
-
-### Code Snippets
-Please make use of the following snippets
-
-- `nodepath` -> `"[Export] protected readonly NodePath NodePath"`
-- `packedscene` -> `"public readonly static PackedScene "`
