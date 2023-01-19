@@ -45,7 +45,7 @@ return 1;
 ### The Order of Things
 The order things in a class starting from top to bottom *(#1 being the very top)*
 
-1. `static` members
+1. `static` properties and functions
 2. `_Ready()` `_Process()`
 3. User defined functions
     - Public functions
