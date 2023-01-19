@@ -6,15 +6,14 @@
 - Class, struct, methods, properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ### Namespaces / usings
-- Please make sure all classes have file-scoped namespaces
-- If a `using` is used across several scripts, consider making it `global` if there are no conflicts
+- All classes use file-scoped namespaces
+- Most `using`'s are `global` though if a using is not used anywhere else it can be local to that file
 
 ### Readability
 - Try to add comments to all the new things you add, not everyone will understand what you did!
 - Favor readability over everything else, space out the code, consider using `=>`, and do not use `new()` if it makes the code look cryptic
-- Use `var` wherever you can, if something looks too cryptic just add a comment
-- Try not to squash every piece of logic into one class, if code is related to a cat put it in a cat class, don't just stuff it all in animals class
-- All abstract classes should start with a capital `A`
+- Use `var` everywhere unless there is a good reason not to
+- All abstract classes start with a capital `A`
 
 ## Example of code
 Before
