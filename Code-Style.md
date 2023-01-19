@@ -1,14 +1,12 @@
 ### Project Specific
-- Please always use `Logger.Log()` over `GD.Print()`
-- `void Preinit(GameManager gameManager)` should go just above `override void _Ready()`
+- Use `Logger.Log()` over `GD.Print()`
 
 ### Case Format
-- Always prefer use of auto properties over readonly keyword and fields
-- Class, struct, methods, protected and public variables and properties are `PascalCase` format
-- Private fields are `camelCase` format
+- Always use properties over fields *(because properties show up in VS CodeLens as fields do not)*
+- Class, struct, methods, properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ### Namespaces / usings
-- Please make sure all classes have file scoped namespaces
+- Please make sure all classes have file-scoped namespaces
 - If a `using` is used across several scripts, consider making it `global` if there are no conflicts
 
 ### Readability
