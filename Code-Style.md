@@ -2,7 +2,7 @@
 - Use `Logger.Log()` over `GD.Print()`
 
 ### Case Format
-- Always use properties over fields *(because properties show up in VS CodeLens as fields do not)*
+- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
 - Class, struct, methods, properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ### Namespaces / usings
