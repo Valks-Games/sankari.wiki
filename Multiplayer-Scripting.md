@@ -17,4 +17,6 @@ Specific opcode messages can be ignored if you don't want to be spammed when deb
 
 In the future a checkbox option will be added to completely turn opcode logging off.
 
+FYI: You will also notice there is a `Auto Host Join` property, use this to make setting up multiplayer testing environments less tedious to setup. For example if this property is enabled then if the game is ran through the editor then it will auto setup a host client and if the game is ran through a exported release it will auto connect to the server as a client.
+
 ![image](https://user-images.githubusercontent.com/6277739/200947488-cebc2ecd-abe6-4117-96e5-44fb66ed1871.png)
