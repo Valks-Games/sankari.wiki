@@ -92,7 +92,7 @@ Net.Client.Send(ClientPacketOpcode.PlayerData, new CPacketPlayerPosition
 Sending a packet from the server to a client is much like sending a packet from a client to the server but there are a few differences.
 - Instead of `CPacket` it is `SPacket`
 - Instead of `APacketClient` it is `APacketServer`
-- Instead of `void Handle()` it is `async Task Handle()`
+- Instead of `void Handle()` it is `async Task Handle()` *(this may change later on)*
 - Instead of `Handle()` being executed server-side, it is executed client-side
 
 Lets create the packet
