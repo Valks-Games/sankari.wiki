@@ -7,6 +7,8 @@ Create a new packet class in `Scripts/Netcode/Packets`
 ```cs
 namespace Sankari.Netcode; // do not forget to include this
 
+// All CPacketXXXX are sent from the client, likewise all SPacketXXXX are sent from the server
+
 // All client packets should start with 'CPacket'
 // Replace 'PlayerData' with whatever name suits the packet
 public class CPacketPlayerData : APacketClient // the class must extend from APacketClient
