@@ -9,7 +9,7 @@
 private int cookies = 3;
 
 // property
-private int Cookies { get; set; } = 3;
+private int Cookies { get; } = 3;
 ```
 
 - Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
