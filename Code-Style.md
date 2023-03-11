@@ -48,7 +48,7 @@ if (x == 0.5f)
 ### Indentation
 *All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
 
-- Use Spaces over Tabs
+- Use Spaces over Tabs *(I chose spaces because they give finer control over indentation)*
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
 
 ### The Order of Things
