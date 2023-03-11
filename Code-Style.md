@@ -45,9 +45,11 @@ if (x == 0.5f)
     z = 4;
 ```
 
-### Tab Size and Line Endings
-- Please use Tabs over Spaces
-- Please set `Tab Size` to `4` and `End of Line Sequence` to `CRLF` *(if you do not do this then you may accidentially change every single line in the project making it extremely difficult to find what you changed and solve merge conflicts)*
+### Indentation
+*All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
+
+- Use Spaces over Tabs
+- Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
 
 ### The Order of Things
 The order things in a class starting from top to bottom *(#1 being the very top)*
