@@ -65,4 +65,4 @@ The order things in a class starting from top to bottom *(#1 being the very top)
 - Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file. For example try to separate all indentation edits in their own commit and have the meaningful changes in another commit.
 
 ### Comments
-- Do not use the words "you", "we", "I". For e.g. instead of "We prioritize input up for vertical dashing", say "Prioritize input up for vertical dashing"
+- Try not to use the words "you", "we", "I". For e.g. instead of "We prioritize input up for vertical dashing", say "Prioritize input up for vertical dashing" (I say "try" because I always break this rule myself)
