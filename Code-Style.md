@@ -69,13 +69,13 @@ public partial class Foo : Node
 
     // Public
     public Dictionary<int, string> Prop1 { get; } = new();
-    public    int Prop2 { get; set; } = 5;
+    public int Prop2 { get; set; } = 5;
 
     // Protected
     protected int Prop3 { get; set; }
     
     // Private
-    private   int Prop4 { get; set; }
+    private int Prop4 { get; set; }
 
     // Godot Functions
     public override void _Ready() { }
