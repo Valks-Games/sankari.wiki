@@ -1,60 +1,17 @@
-### Project Specific
-- Use `Logger.Log()` over `GD.Print()`
-
-### Case Format
-- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
-
-```cs
-// field
-private int cookies = 3;
-
-// property
-private int Cookies { get; } = 3;
-```
-
-- Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
-
-### Namespaces / usings
-- All classes use file-scoped namespaces
-- Most `using`'s are `global` though if a using is not used anywhere else it can be local to that file
-
 ### Readability
+- Most `using`'s should be defined as `global` in a main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
 - Favor readability over everything else, space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 - Use `var` everywhere unless there is a good reason not to
 
-## Example of code
-Before
-```cs
-if((x*(2*z))==3){
-    foo(a,b,c);
-    bar();
-}
-if(x==(float)0.5)z=4;
-```
-
-After
-```cs
-if ((x * 2 * z) == 3) 
-{
-    foo(a, b, c);
-    bar();
-}
-
-if (x == 0.5f)
-    z = 4;
-```
-
-### Indentation
-*All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
-
-- Use Spaces over Tabs *(I chose spaces because they give finer control over indentation and they look nicer in GitHub code view)*
-- Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
-
-### The Order of Things
-The order things in a class starting from top to bottom *(#1 being the very top)*
+### Example of Code
+- Keep props and functions ordered as I have done below
+- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
+- Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ```cs
+namespace Sandbox; // 99% of the time you should be using file-scoped namespaces
+
 public partial class Foo : Node
 {
     // Static Props
@@ -90,6 +47,15 @@ public partial class Foo : Node
     private void _on_viewport_gui_input(InputEvent @event) { }
 }
 ```
+
+### Project Specific
+- Use `Logger.Log()` over `GD.Print()`
+
+### Indentation
+*All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
+
+- Use Spaces over Tabs *(I chose spaces because they give finer control over indentation and they look nicer in GitHub code view)*
+- Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
 
 ### GitHub
 - Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file. For example try to separate all indentation edits in their own commit and have the meaningful changes in another commit. (I usually break this rule if I'm the only one contributing, but if I'm working with other people I'm going to make large effort to make my commit names have meaningful names)
