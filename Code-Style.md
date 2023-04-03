@@ -5,7 +5,7 @@
 - Use `var` everywhere unless there is a good reason not to
 
 ### Example of Code
-- Keep props and functions ordered as I have done below
+- Try to keep props and functions ordered as I have done below
 - Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
 - Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
@@ -40,6 +40,13 @@ public partial class Foo : Node
     // Godot Functions
     public override void _Ready() { }
     public override void _PhysicsProcess(double delta) { }
+
+    // Overrides
+    public override string ToString() { }
+
+    // Abstract and virtual functions
+    public abstract AbstractFunction();
+    public virtual VirtualFunction() { }
 
     // User Defined Functions
     public void UserDefinedFunction1() { }
