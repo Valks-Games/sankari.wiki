@@ -12,7 +12,7 @@
 ```cs
 namespace Sandbox; // 99% of the time you should be using file-scoped namespaces like this
 
-public partial class Foo : Node
+public abstract partial class Foo : Node
 {
     // Static Props
     public static int StaticProp { get; set; }
