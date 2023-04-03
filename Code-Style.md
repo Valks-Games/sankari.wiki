@@ -24,15 +24,18 @@ public partial class Foo : Node
     [Export] public int    ExportedProp1 { get; set; }
     [Export] public string ExportedProp2 { get; set; }
 
-    // Public
+    // Public Props
     public Dictionary<int, string> Prop1 { get; } = new();
     public int Prop2 { get; set; } = 5;
 
-    // Protected
+    // Protected Props
     protected int Prop3 { get; set; }
     
-    // Private
+    // Private Props
     private int Prop4 { get; set; }
+
+    // Constructor
+    public Foo() { }
 
     // Godot Functions
     public override void _Ready() { }
