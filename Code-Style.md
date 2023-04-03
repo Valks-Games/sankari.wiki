@@ -34,7 +34,7 @@ public abstract partial class Foo : Node
     // Private Props
     private int Prop4 { get; set; }
 
-    // If you must define private fields, define them here
+    // If you must define private fields, define them here (for e.g. maybe you are using Interlocked.Read(...))
     private int _field;
 
     // Constructor
