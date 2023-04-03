@@ -54,12 +54,42 @@ if (x == 0.5f)
 ### The Order of Things
 The order things in a class starting from top to bottom *(#1 being the very top)*
 
-1. `static` properties and functions
-2. `_Ready()` `_Process()`
-3. User defined functions
-    - Public functions
-    - Private functions
-4. Godot signal functions
+```cs
+public partial class Foo : Node
+{
+    // Static Props
+    public static int StaticProp { get; set; }
+
+    // Static Functions
+    public static void StaticFunction() { }
+
+    // Exported Godot Props
+    [Export] public int    ExportedProp1 { get; set; }
+    [Export] public string ExportedProp2 { get; set; }
+
+    // Public
+    public Dictionary<int, string> Prop1 { get; } = new();
+    public    int Prop2 { get; set; } = 5;
+
+    // Protected
+    protected int Prop3 { get; set; }
+    
+    // Private
+    private   int Prop4 { get; set; }
+
+    // Godot Functions
+    public override void _Ready() { }
+    public override void _PhysicsProcess(double delta) { }
+
+    // User Defined Functions
+    public void UserDefinedFunction1() { }
+    private void UserDefinedFunction2() { }
+
+    // Godot Signal Functions
+    private void _on_menu_btn1_pressed() { }
+    private void _on_viewport_gui_input(InputEvent @event) { }
+}
+```
 
 ### GitHub
 - Try not to commit all your work in one commit, create commits with meaningful messages describing small things you add here and there. Or at least create a commit for each separate file. For example try to separate all indentation edits in their own commit and have the meaningful changes in another commit. (I usually break this rule if I'm the only one contributing, but if I'm working with other people I'm going to make large effort to make my commit names have meaningful names)
