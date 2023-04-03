@@ -1,7 +1,7 @@
 ### Readability
 - Most `using`'s should be defined as `global` in a main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
-- Favor readability over everything else, space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
+- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 - Use `var` everywhere unless there is a good reason not to
 
 ### Example of Code
