@@ -34,7 +34,7 @@ public abstract partial class Foo : Node
     // Private Props
     private int Prop4 { get; set; }
 
-    // If you must define private fields, define them here with a underscore in front of their names
+    // If you must define private fields, define them here
     private int _field;
 
     // Constructor
