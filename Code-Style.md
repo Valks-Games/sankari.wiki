@@ -54,7 +54,7 @@ public partial class Foo : Node
 ### Indentation
 *All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
 
-- Use Spaces over Tabs *(I chose spaces because they give finer control over indentation and they look nicer in GitHub code view)*
+- Use Spaces over Tabs *(I use spaces because they give finer control over indentation and they look nicer in GitHub)*
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
 
 ### GitHub
