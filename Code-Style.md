@@ -10,7 +10,7 @@
 - Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ```cs
-namespace Sandbox; // 99% of the time you should be using file-scoped namespaces
+namespace Sandbox; // 99% of the time you should be using file-scoped namespaces like this
 
 public partial class Foo : Node
 {
