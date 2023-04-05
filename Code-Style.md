@@ -1,9 +1,3 @@
-### Readability
-- Most `using`'s should be defined as `global` in a main manager class
-- Try to add comments to all the new things you add, not everyone will understand what you did!
-- Use `var` everywhere unless there is a good reason not to
-- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
-
 ### Example of Code
 - Try to keep props and functions ordered as I have done below
 - Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
@@ -60,6 +54,12 @@ public abstract partial class Foo : Node
     private void _on_viewport_gui_input(InputEvent @event) { }
 }
 ```
+
+### Readability
+- Most `using`'s should be defined as `global` in a main manager class
+- Try to add comments to all the new things you add, not everyone will understand what you did!
+- Use `var` everywhere unless there is a good reason not to
+- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 
 ### Project Specific
 - Use `Logger.Log()` over `GD.Print()`
