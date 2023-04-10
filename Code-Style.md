@@ -1,6 +1,27 @@
 # Welcome to Valks Coding Style Reference
 I try to be as consistent as possible when coding new things so that's why I created this. You do not have to follow this to the letter as sometimes even I don't follow this, all that counts is the effort you make. This is by no means complete, things are constantly being added and removed. If you know something that could be improved on, please tell me!
 
+## Decoupling Code
+If a function has too many parameters consider creating a class to contain those parameters.
+
+A class should only handle things related to itself and any of its dependencies but should never manage its dependents. For this look into using the observer pattern.
+
+Try to avoid creating a class that acts as a dumping ground for all sorts of public static data that's not related to each other. Instead try to keep the appropriate data related to the appropriate classes. This is not always clear on how to do.
+
+If a function has more than 20 lines of code, then that function may be too long. Consider splitting that function up into smaller functions.
+
+If all classes share similar functionality consider making all those classes extend from a abstract class.
+
+Don't over engineer code. I'm looking at you reflection.
+
+## Readability
+- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
+- Most `using`'s should be defined as `global` in a main manager class
+- Try to add comments to all the new things you add, not everyone will understand what you did!
+- Use `var` everywhere unless there is a good reason not to
+- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
+- Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
+
 ## Order of Things
 ```cs
 namespace Sandbox; // 99% of the time you should be using file-scoped namespaces like this
@@ -55,27 +76,6 @@ public abstract partial class Foo : Node
     private void _on_viewport_gui_input(InputEvent @event) { }
 }
 ```
-
-## Decoupling Code
-If a function has too many parameters consider creating a class to contain those parameters.
-
-A class should only handle things related to itself and any of its dependencies but should never manage its dependents. For this look into using the observer pattern.
-
-Try to avoid creating a class that acts as a dumping ground for all sorts of public static data that's not related to each other. Instead try to keep the appropriate data related to the appropriate classes. This is not always clear on how to do.
-
-If a function has more than 20 lines of code, then that function may be too long. Consider splitting that function up into smaller functions.
-
-If all classes share similar functionality consider making all those classes extend from a abstract class.
-
-Don't over engineer code. I'm looking at you reflection.
-
-## Readability
-- Most `using`'s should be defined as `global` in a main manager class
-- Try to add comments to all the new things you add, not everyone will understand what you did!
-- Use `var` everywhere unless there is a good reason not to
-- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
-- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
-- Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
 ## Project Specific
 - Use `Logger.Log()` over `GD.Print()`
