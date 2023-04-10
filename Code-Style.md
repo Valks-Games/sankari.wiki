@@ -67,6 +67,8 @@ If a function has more than 20 lines of code, then that function may be too long
 
 If all classes share similar functionality consider making all those classes extend from a abstract class.
 
+Don't over engineer code. I'm looking at you reflection.
+
 ## Readability
 - Most `using`'s should be defined as `global` in a main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
