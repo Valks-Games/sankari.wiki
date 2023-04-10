@@ -72,7 +72,7 @@ public abstract partial class Foo : Node
     private void UserDefinedFunction2() { }
 
     // Godot Signal Functions
-    // If they are connected from the editor use this_format() but if they are connected from
+    // If they are connected from the editor use_this_format() but if they are connected from
     // within script then use PascalCaseFormat()
     private void _on_menu_btn1_pressed() { }
     private void _on_viewport_gui_input(InputEvent @event) { }
