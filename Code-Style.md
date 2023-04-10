@@ -79,6 +79,9 @@ public abstract partial class Foo : Node
 }
 ```
 
+## Naming Godot Assets
+Lets use `snake_case` for naming all Godot assets like scenes, pngs, and resources. All scripts will use `PascalCase` format.
+
 ## Project Specific
 - Use `Logger.Log()` over `GD.Print()`
 
