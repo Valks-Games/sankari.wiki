@@ -89,5 +89,5 @@ public abstract partial class Foo : Node
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
 
 ## Commits
-- Try not to commit all your work in one commit, create commits with meaningful messages describing things you add here and there. Separate all indentation edits in their own commit and have the meaningful changes in other commits. I highly recommend using the GitHub Desktop App as with this you can highlight specific lines from a file to commit instead of committing the entire file.
+- Try not to commit all your work in one commit, create commits with meaningful messages describing things you add here and there. Separate all indentation edits in their own commit and have the meaningful changes in other commits. I highly recommend using [the GitHub Desktop App](https://desktop.github.com/) as with this you can highlight specific lines from a file to commit instead of committing the entire file.
 
