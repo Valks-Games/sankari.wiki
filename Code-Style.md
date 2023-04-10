@@ -68,7 +68,7 @@ public abstract partial class Foo : Node
     public virtual VirtualFunction() { }
 
     // User Defined Functions
-    public void UserDefinedFunction1() { }
+    public  void UserDefinedFunction1() { }
     private void UserDefinedFunction2() { }
 
     // Godot Signal Functions
