@@ -56,6 +56,17 @@ public abstract partial class Foo : Node
 }
 ```
 
+## Decoupling Code
+If a function has too many parameters consider creating a class to contain those parameters.
+
+A class should only handle things related to itself and any of its dependencies but should never manage its dependents. For this look into using the observer pattern.
+
+Try to avoid creating a class that acts as a dumping ground for all sorts of public static data that's not related to each other. Instead try to keep the appropriate data related to the appropriate classes. This is not always clear on how to do.
+
+If a function has more than 20 lines of code, then that function may be too long. Consider splitting that function up into smaller functions.
+
+If all classes share similar functionality consider making all those classes extend from a abstract class.
+
 ## Readability
 - Most `using`'s should be defined as `global` in a main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
