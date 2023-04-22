@@ -28,6 +28,12 @@ Don't over engineer code. I'm looking at you reflection.
 ```cs
 namespace Sandbox; // 99% of the time you should be using file-scoped namespaces like this
 
+// Put local using's after namespace declaration otherwise they will not override the global using's
+using Godot.Collections;
+
+// Please define alias's after the namespace declaration as well
+using Timer = Godot.Timer;
+
 public abstract partial class Foo : Node
 {
     // Static Props
