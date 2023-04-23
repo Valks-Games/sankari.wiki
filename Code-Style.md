@@ -16,6 +16,35 @@ If all classes share similar functionality consider making all those classes ext
 
 Don't over engineer code. I'm looking at you reflection.
 
+## Common Mistakes
+Lets say you have hotkeys stored as `Dictionary<StringName, Array<InputEvent>>`. You want to store a copy of this to keep track of the default hotkeys. So you do the following.
+
+```cs
+Hotkeys = new(DefaultHotkeys);
+```
+
+Even though they are now stored in different dictionaries, they are still referencing the same array and each element in that array is referencing the same element. This means if you change a hotkey, the default hotkeys dictionary will also be updated.
+
+In order to fix this we have to ensure everything is unique.
+
+```cs
+// Create a new dictionary
+Hotkeys = new();
+
+foreach (var element in DefaultHotkeys)
+{
+    // Create a new array
+    var arr = new Array<InputEvent>();
+
+    foreach (var item in DefaultHotkeys[element.Key])
+        // Ensure each InputEvent is unique
+        // Note that Duplicate() is a built in Godot function from the Godot.Resource class
+        arr.Add((InputEvent)item.Duplicate());
+
+    Hotkeys.Add(element.Key, arr);
+}
+```
+
 ## Readability
 - Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
 - Most `using`'s should be defined as `global` in a main manager class
