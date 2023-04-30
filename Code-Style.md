@@ -46,7 +46,6 @@ foreach (var element in DefaultHotkeys)
 ```
 
 ## Readability
-- Always use properties over fields *(because properties show up in VS CodeLens, as fields do not)*
 - Most `using`'s should be defined as `global` in a main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
 - Use `var` everywhere unless there is a good reason not to
@@ -85,8 +84,7 @@ public abstract partial class Foo : Node
     // Private Props
     private int Prop4 { get; set; }
 
-    // If you must define private fields, define them here (for e.g. maybe you are using Interlocked.Read(...))
-    private int _field;
+    private readonly int field;
 
     // Constructor
     public Foo() { }
