@@ -47,7 +47,7 @@ foreach (var element in DefaultHotkeys)
 
 ## Readability
 - If a variable is accessed outside of its class then define it as a property otherwise define it as a private field
-- Most `using`'s should be defined as `global` in a main manager class
+- Most `using`'s should be defined as `global` in the main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
 - Use `var` everywhere unless there is a good reason not to
 - Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
