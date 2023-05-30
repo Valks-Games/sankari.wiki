@@ -71,9 +71,9 @@ public abstract partial class Foo : Node
     // Static Functions
     public static void StaticFunction() { }
 
-    // Exported Godot Props
-    [Export] public int    ExportedProp1 { get; set; }
+    // Exported Godot Variables (can be fields or props, most of the time you will just use fields)
     [Export] public string ExportedProp2 { get; set; }
+    [Export] int exportedProp1;
 
     // Props
     public Dictionary<int, string> Prop1 { get; } = new();
