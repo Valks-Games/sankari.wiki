@@ -92,22 +92,15 @@ public abstract partial class Foo : Node
     public override void _Ready() { }
     public override void _PhysicsProcess(double delta) { }
 
-    // Overrides
-    public override string ToString() { }
-
-    // Abstract and virtual functions
-    public abstract AbstractFunction();
-    public virtual VirtualFunction() { }
-
     // User Defined Functions
-    public  void UserDefinedFunction1() { }
-    private void UserDefinedFunction2() { }
+    public void UserDefinedFunction1() { }
+    void UserDefinedFunction2() { }
 
     // Godot Signal Functions
     // If they are connected from the editor use_this_format() but if they are connected from
     // within script then use PascalCaseFormat()
-    private void _on_menu_btn1_pressed() { }
-    private void _on_viewport_gui_input(InputEvent @event) { }
+    void _on_menu_btn1_pressed() { }
+    void _on_viewport_gui_input(InputEvent @event) { }
 }
 ```
 
