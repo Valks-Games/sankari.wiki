@@ -75,12 +75,12 @@ public abstract partial class Foo : Node
     [Export] public int    ExportedProp1 { get; set; }
     [Export] public string ExportedProp2 { get; set; }
 
-    // Public Props
+    // Props
     public Dictionary<int, string> Prop1 { get; } = new();
     public int Prop2 { get; set; } = 5;
 
-    // Protected Props
-    protected int Prop3 { get; set; }
+    // Protected fields
+    protected int field;
     
     // Private fields
     int field;
