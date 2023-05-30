@@ -82,10 +82,8 @@ public abstract partial class Foo : Node
     // Protected Props
     protected int Prop3 { get; set; }
     
-    // Private Props
-    private int Prop4 { get; set; }
-
-    private readonly int field;
+    // Private fields
+    int field;
 
     // Constructor
     public Foo() { }
