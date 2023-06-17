@@ -8,6 +8,16 @@ I highly recommend installing [GitHub Desktop](https://desktop.github.com/), it 
 4. Push and pull changes from your fork with `git pull` `git push`
 5. Create a pull request through the GitHub website to merge your work with this repo
 
+### Clone with Submodules
+```
+git clone --recursive <url>
+```
+
+### Update Git Submodules
+```
+git submodule update --init --recursive
+```
+
 ### How to Delete Commits From Your Fork
 ```bash
 # Delete all commits except for <last_working_commit_id>
