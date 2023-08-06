@@ -49,7 +49,7 @@ foreach (var element in DefaultHotkeys)
 - If a variable is accessed outside of its class then define it as a property otherwise define it as a private field
 - Most `using`'s should be defined as `global` in the main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
-- Use `var` everywhere unless there is a good reason not to
+- If you know what the function is returning on the right, then use var on the left
 - Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 - Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
