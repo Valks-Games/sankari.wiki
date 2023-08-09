@@ -19,3 +19,14 @@ You try to use `tileMap.SetCell(...)` to set a cell in the tilemap but it instea
 This could be do to many reasons
 - The `sourceId` is set to `-1` or not set to the value that was assigned to it in the editor. Note that the `sourceId` is assigned by the editor, you have no control over this number, you will have to check this number by hovering your mouse over any of the tiles in the tilemap.
 - The `atlasCoords` was set to `(-1, -1)` or to a tile atlas position that does not exist.
+
+## Copying Arrays
+Lets say you have hotkeys stored as `Dictionary<StringName, Array<InputEvent>>`. You want to store a copy of this to keep track of the default hotkeys. So you do the following.
+
+```cs
+Hotkeys = new(DefaultHotkeys);
+```
+
+Even though they are now stored in different dictionaries, they are still referencing the same array and each element in that array is referencing the same element. This means if you change a hotkey, the default hotkeys dictionary will also be updated.
+
+In order to fix this we have to ensure everything is unique.
