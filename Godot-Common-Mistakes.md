@@ -1,0 +1,21 @@
+## Resource is not showing up in inspector
+```cs
+// The [GlobalClass] attribute must be added in order for Godot to see this resource properly in the inspector
+// The sealed modifier is added to prevent inheriting from this class as it will never be needed. Also performance may be increased by adding this modifier.
+[GlobalClass]
+public sealed partial class Test : Resource
+{
+    // Note that this must be a public field as Godot does not support properties in resources
+    [Export] public int Integer;
+
+    // Note that Godot does not support System.Collections.Generic.(...)
+    // Godot does support Godot.Collections.(...) but these are generally not nice to work with when assigning values in the inspector
+}
+```
+
+## Tiles are not showing up in tilemaps
+You try to use `tileMap.SetCell(...)` to set a cell in the tilemap but it instead wipes the cell.
+
+This could be do to many reasons
+- The `sourceId` is set to `-1` or not set to the value that was assigned to it in the editor. Note that the `sourceId` is assigned by the editor, you have no control over this number, you will have to check this number by hovering your mouse over any of the tiles in the tilemap.
+- The `atlasCoords` was set to `(-1, -1)` or to a tile atlas position that does not exist.
