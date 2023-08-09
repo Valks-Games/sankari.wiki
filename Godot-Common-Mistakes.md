@@ -30,3 +30,21 @@ Hotkeys = new(DefaultHotkeys);
 Even though they are now stored in different dictionaries, they are still referencing the same array and each element in that array is referencing the same element. This means if you change a hotkey, the default hotkeys dictionary will also be updated.
 
 In order to fix this we have to ensure everything is unique.
+
+```cs
+// Create a new dictionary
+Hotkeys = new();
+
+foreach (var element in DefaultHotkeys)
+{
+    // Create a new array
+    var arr = new Array<InputEvent>();
+
+    foreach (var item in DefaultHotkeys[element.Key])
+        // Ensure each InputEvent is unique
+        // Note that Duplicate() is a built in Godot function from the Godot.Resource class
+        arr.Add((InputEvent)item.Duplicate());
+
+    Hotkeys.Add(element.Key, arr);
+}
+```
