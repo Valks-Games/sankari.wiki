@@ -1,5 +1,3 @@
-# Valks Coding Style Reference
-
 ### Access modifiers, properties and fields
 ```cs
 // Variables accessed from other scripts should be public properties
