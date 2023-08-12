@@ -58,6 +58,42 @@ await GUtils.WaitOneFrame(this);
 MyUserDefinedFunction();
 ```
 
+### Use C# Delegate Events over Godot Signals
+```cs
+// My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the original definition.
+// Signals are more performant with the engine and can be seen inside the inspector but this is negligible when compared to readability for me
+// Below is an example of how to setup and use a C# delegate
+
+public static event Action<int> RaccoonCountChanged;
+
+void OnAddRaccoonButtonPressed()
+{
+    // raccoonCount is a private field defined above
+    // Add 1 to raccoonCount and notify all listeners that this event was fired
+    RaccoonCountChanged?.Invoke(++raccoonCount);
+}
+
+// Listen and do something when the event is fired (this can be done from any script since the event was made static)
+RaccoonCountChanged += count => 
+{
+    UpdateUI(count);
+}
+
+// Note that there are several ways to do the above syntax
+
+// '=>' can be used if there is only one statement in the function
+RaccoonCountChanged += count => UpdateUI(count);
+
+// Maybe we do not care about count
+RaccoonCountChanged += _ => UpdateUI();
+
+// Another way
+RaccoonCountChanged += UpdateUI;
+
+// Here is what UpdateUI function looks like
+void UpdateUI(int count) { ... }
+```
+
 ### Indentation
 - Use Spaces over Tabs
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
