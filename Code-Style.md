@@ -1,49 +1,59 @@
-# Welcome to Valks Coding Style Reference
+# Valks Coding Style Reference
 I try to be as consistent as possible when coding new things so that's why I created this. **You do not have to follow this to the letter** as sometimes even I don't follow this, all that counts is the effort you make. 
 
 This is by no means complete, things are constantly being added and removed. If you know something that could be improved on, please tell me!
 
-## Readability
-- If a variable is accessed outside of its class then define it as a property otherwise define it as a private field
+```cs
+// Variables accessed from other scripts should be public properties
+public int Property { get; }
+
+// Variables that only exist within the scope of a script should be private fields
+// Notice how the private keyword was not added here
+int field;
+```
+
+```cs
+// Do not do this because you can't see the type on the right side
+var sheep = GetSheepCount();
+
+// This is okay
+var sheep = 12;
+
+// This is okay
+int sheep = GetSheepCount();
+```
+
 - Most `using`'s should be defined as `global` in the main manager class
 - Try to add comments to all the new things you add, not everyone will understand what you did!
-- If you know what the function is returning on the right, then use var on the left
 - Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
 - Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
 
-## Order of Things
 ```cs
-namespace Sandbox; // 99% of the time you should be using file-scoped namespaces like this
+// While reading everything here take note of the order things are defined from top to bottom
+
+// Please always use file-scoped namespaces
+namespace MyProject; 
 
 // Put local using's after namespace declaration otherwise they will not override the global using's
+// Do not add 'using System; using Godot;' as these are most likely defined in global usings
 using Godot.Collections;
-
-// Please define alias's after the namespace declaration as well
 using Timer = Godot.Timer;
 
 public abstract partial class Foo : Node
 {
-    // Static Props
     public static int StaticProp { get; set; }
 
-    // Static Functions
     public static void StaticFunction() { }
 
-    // Exported Godot Variables (can be fields or props, most of the time you will just use fields)
-    [Export] public string ExportedProp2 { get; set; }
-    [Export] int exportedProp1;
+    [Export] HBoxContainer hbox;
 
-    // Props
     public Dictionary<int, string> Prop1 { get; } = new();
     public int Prop2 { get; set; } = 5;
 
-    // Protected fields
     protected int field;
     
-    // Private fields
     int field;
 
-    // Constructor
     public Foo() { }
 
     // Godot Functions
