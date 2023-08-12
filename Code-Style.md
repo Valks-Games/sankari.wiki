@@ -67,21 +67,27 @@ MyUserDefinedFunction();
 // negligible when compared to readability for me.
 // Below is an example of how to setup and use a C# delegate
 
-// Define the event
-public static event Action<int> RaccoonCountChanged;
-
-void OnAddRaccoonButtonPressed()
+public partial class UIJob : Node
 {
-    // raccoonCount is a private field defined above
-    // Add 1 to raccoonCount and notify all listeners that this event was fired
-    RaccoonCountChanged?.Invoke(++raccoonCount);
+    // Define the event
+    public static event Action<int> RaccoonCountChanged;
+
+    void OnAddRaccoonButtonPressed()
+    {
+        // raccoonCount is a private field defined above
+        // Add 1 to raccoonCount and notify all listeners that this event was fired
+        RaccoonCountChanged?.Invoke(++raccoonCount);
+    }
 }
 
-// Listen and do something when the event is fired (this can be done from any script 
-// since the event was made static)
-RaccoonCountChanged += count => 
+public partial class UIInfo : Node
 {
-    UpdateUI(count);
+    // Listen and do something when the event is fired (this can be done from any script 
+    // since the event was made static)
+    UIJob.RaccoonCountChanged += count => 
+    {
+        UpdateUI(count);
+    }
 }
 ```
 
