@@ -14,7 +14,7 @@ void MyFunction()
 }
 ```
 
-### When to use 'var'
+### When to use '`var`'
 ```cs
 // Do not do this because you can't see the type on the right side
 var sheep = GetSheepCount();
@@ -39,6 +39,23 @@ using Newtonsoft.Json;
 // As long as you define the namespace the global usings will be included
 // This is called a file-scoped namespace, notice there are no '{ }'
 namespace MyProject;
+```
+
+### When to use `CallDeferred()` and `GUtils.WaitOneFrame()`
+```cs
+// Using CallDeferred on Godot functions is completely fine. My reason for this is you can't Ctrl + Click on functions that use CallDeferred to
+// go to the source of that function.
+// For my specific scenario, if call deferred was not used below then the focus would not be grabbed for my LineEdit node
+CallDeferred("grab_focus");
+
+// CallDeferred can also be used like this
+// Since AddChild() is a Godot function this is fine as well
+CallDeferred("add_child", myChild);
+
+// If you need to CallDeferred on a user-defined function, please do the following instead
+await GUtils.WaitOneFrame(this);
+
+MyUserDefinedFunction();
 ```
 
 ### Indentation
