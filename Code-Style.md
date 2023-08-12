@@ -3,21 +3,6 @@ I try to be as consistent as possible when coding new things so that's why I cre
 
 This is by no means complete, things are constantly being added and removed. If you know something that could be improved on, please tell me!
 
-## Decoupling Code
-If a function has too many parameters consider creating a class to contain those parameters.
-
-A class should only handle things related to itself and any of its dependencies but should never manage its dependents (unless you're following the component pattern). For this look into using the observer pattern.
-
-Try to avoid creating a class that acts as a dumping ground for all sorts of public static data that's not related to each other. Instead try to keep the appropriate data related to the appropriate classes. This is not always clear on how to do.
-
-If a function has more than 20 lines of code, then that function may be too long. Consider splitting that function up into smaller functions.
-
-If all classes share similar functionality consider making all those classes extend from a abstract class.
-
-Don't over engineer code. I'm looking at you reflection.
-
-[Common Mistakes](https://github.com/Valks-Games/sankari/wiki/Godot-Common-Mistakes)
-
 ## Readability
 - If a variable is accessed outside of its class then define it as a property otherwise define it as a private field
 - Most `using`'s should be defined as `global` in the main manager class
@@ -88,7 +73,5 @@ Lets use `snake_case` for naming all Godot assets like scenes, pngs, and resourc
 
 - Use Spaces over Tabs *(I use spaces because they give finer control over indentation and they look nicer in GitHub)*
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
-
-## Commits
-- Try not to commit all your work in one commit, create commits with meaningful messages describing things you add here and there. Separate all indentation edits in their own commit and have the meaningful changes in other commits. I highly recommend using the [GitHub Desktop App](https://desktop.github.com/) as with this you can highlight specific lines from a file to commit instead of committing the entire file.
+- Please separate very large indentation commits from more sophisticated commits
 
