@@ -1,8 +1,4 @@
 # Valks Coding Style Reference
-I try to be as consistent as possible when coding new things so that's why I created this. **You do not have to follow this to the letter** as sometimes even I don't follow this, all that counts is the effort you make. 
-
-This is by no means complete, things are constantly being added and removed. If you know something that could be improved on, please tell me!
-
 ```cs
 // Variables accessed from other scripts should be public properties
 public int Property { get; }
