@@ -63,7 +63,6 @@ MyUserDefinedFunction();
 // My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the original definition.
 // Signals are more performant with the engine and can be seen inside the inspector but this is negligible when compared to readability for me
 // Below is an example of how to setup and use a C# delegate
-
 public static event Action<int> RaccoonCountChanged;
 
 void OnAddRaccoonButtonPressed()
@@ -79,7 +78,7 @@ RaccoonCountChanged += count =>
     UpdateUI(count);
 }
 
-// Note that there are several ways to do the above syntax
+// I will take this opportunity to show there are several ways to do the above syntax
 
 // '=>' can be used if there is only one statement in the function
 RaccoonCountChanged += count => UpdateUI(count);
