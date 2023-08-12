@@ -61,8 +61,10 @@ MyUserDefinedFunction();
 
 ### Use C# Delegate Events over Godot Signals
 ```cs
-// My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the original definition.
-// Signals are more performant with the engine and can be seen inside the inspector but this is negligible when compared to readability for me
+// My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the 
+// original definition.
+// Signals are more performant with the engine and can be seen inside the inspector but this is 
+// negligible when compared to readability for me.
 // Below is an example of how to setup and use a C# delegate
 public static event Action<int> RaccoonCountChanged;
 
