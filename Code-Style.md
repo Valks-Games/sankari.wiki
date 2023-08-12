@@ -19,60 +19,16 @@ var sheep = 12;
 int sheep = GetSheepCount();
 ```
 
-- Most `using`'s should be defined as `global` in the main manager class
-- Try to add comments to all the new things you add, not everyone will understand what you did!
-- Space out the code, consider using `=>`, and do not use `new()` if it makes the code look too cryptic
-- Class, struct, methods, and properties are all `PascalCase` format *(this goes for private, protected and public)*
-
 ```cs
-// While reading everything here take note of the order things are defined from top to bottom
+// These are always defined in the global usings in the 'game manager' script so there is no need
+// to add them to every script
+using Godot;
+using System;
 
-// Please always use file-scoped namespaces
-namespace MyProject; 
-
-// Put local using's after namespace declaration otherwise they will not override the global using's
-// Do not add 'using System; using Godot;' as these are most likely defined in global usings
-using Godot.Collections;
-using Timer = Godot.Timer;
-
-public abstract partial class Foo : Node
-{
-    public static int StaticProp { get; set; }
-
-    public static void StaticFunction() { }
-
-    [Export] HBoxContainer hbox;
-
-    public Dictionary<int, string> Prop1 { get; } = new();
-    public int Prop2 { get; set; } = 5;
-
-    protected int field;
-    
-    int field;
-
-    public Foo() { }
-
-    // Godot Functions
-    public override void _Ready() { }
-    public override void _PhysicsProcess(double delta) { }
-
-    // User Defined Functions
-    public void UserDefinedFunction1() { }
-    void UserDefinedFunction2() { }
-
-    // Godot Signal Functions
-    // If they are connected from the editor use_this_format() but if they are connected from
-    // within script then use PascalCaseFormat()
-    void _on_menu_btn1_pressed() { }
-    void _on_viewport_gui_input(InputEvent @event) { }
-}
+// As long as you define the namespace the global usings will be included
+// This is called a file-scoped namespace, notice there are no '{ }'
+namespace MyProject;
 ```
-
-## Naming Godot Assets
-Lets use `snake_case` for naming all Godot assets like scenes, pngs, and resources. All scripts will use `PascalCase` format.
-
-## Project Specific
-- Use `Logger.Log()` over `GD.Print()`
 
 ## Indentation
 *All of these settings should be set in the `.editorconfig` already but if they are not then please use these*
