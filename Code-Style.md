@@ -77,7 +77,8 @@ void OnAddRaccoonButtonPressed()
     RaccoonCountChanged?.Invoke(++raccoonCount);
 }
 
-// Listen and do something when the event is fired (this can be done from any script since the event was made static)
+// Listen and do something when the event is fired (this can be done from any script 
+// since the event was made static)
 RaccoonCountChanged += count => 
 {
     UpdateUI(count);
