@@ -2,7 +2,6 @@
 ```cs
 // Variables accessed from other scripts should be public properties with the exception of Godot
 // exports as shown below
-
 public int Property { get; }
 
 // Always use fields when using Godot exports because properties can break with custom defined
