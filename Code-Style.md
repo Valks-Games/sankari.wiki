@@ -6,8 +6,8 @@ public int Property { get; }
 
 // Due to the limitations with properties and Godot exports, always use fields when using exports. 
 // Below are two examples of what is acceptable
-[Export] public int Health;
-[Export] int defenseRating;
+[Export] public int Width;
+[Export] int secretId;
 
 // Variables that only exist within the scope of a script should be private fields
 // Notice how the private access modifier was not added here as it is added by default
@@ -34,7 +34,7 @@ int sheep = GetSheepCount();
 
 ### Global and local usings
 ```cs
-// These are always defined in the global usings in the 'game manager' script so there is no need
+// These are always defined in the global usings in the 'main manager' script so there is no need
 // to add them to every script
 using Godot;
 using System;
