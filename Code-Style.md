@@ -98,6 +98,10 @@ public partial class UIInfo : Node
 }
 ```
 
+### Try to avoid the use of `static`
+- Static members exist for the duration of the applications life which can increase the memory usage.
+- Static removes the 'modularity' making testability harder and a programmer is more prone to using a static where it should not be used
+
 ### Indentation
 - Use Spaces over Tabs
 - Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
