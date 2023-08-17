@@ -24,19 +24,20 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// Do not do use var here because you cannot see what the type is on the right side
+// var is not used here because the type cannot be seen on either side of the equals sign.
+// var is not used here because the type cannot be seen on the left or right.
 var sheep = GetSheepCount();
 
-// This is okay
+// This is okay because it is obvious that 12 is an int.
 var sheep = 12;
 
-// This is okay
+// This is okay because the type is shown on the left.
 int sheep = GetSheepCount();
 ```
 
 ### Global and local usings
 ```cs
-// These are always defined in the global usings in the 'main manager' script so there is no need
+// These are always defined in the main manager script as global usings so there is no need
 // to add them to every script
 using Godot;
 using System;
@@ -44,14 +45,14 @@ using System;
 // Some usings should be local as they are specific to a file
 using Newtonsoft.Json;
 
-// As long as you define the namespace the global usings will be included
-// This is called a file-scoped namespace, notice there are no '{ }'
+// As long as the namespace is defined, global usings will be included.
+// The line below is called a file-scoped namespace; notice there are no '{ }'
 namespace MyProject;
 ```
 
 ### When to use `CallDeferred()` and `GUtils.WaitOneFrame()`
 ```cs
-// Using CallDeferred on Godot functions is completely fine.
+// Using CallDeferred on Godot functions is acceptable.
 // For my specific scenario, if call deferred was not used below then the focus would not be grabbed for 
 // a LineEdit node
 CallDeferred("grab_focus");
