@@ -5,7 +5,7 @@
 public int Property { get; }
 
 // Due to the limitations with properties and Godot exports, always use fields when using exports. 
-// Below are 2 examples of what is acceptable
+// Below are two examples of what is acceptable
 [Export] public int Health;
 [Export] int defenseRating;
 
