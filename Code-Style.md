@@ -95,11 +95,33 @@ public partial class UIInfo : Node
 }
 ```
 
-### Try to avoid the use of `static`
-- Static members exist for the duration of the applications life which can increase memory usage
-- Static removes the 'modularity' making testability harder and a programmer is more prone to using a static where it should not be used
-
 ### Indentation
-- Use Spaces over Tabs
-- Set `Indent Size` to `4` and `End of Line Sequence` to `CRLF`
-- Please separate very large indentation commits from more sophisticated commits
+```cs
+// Do not do this
+public void Foo(){GD.Print("Bar");}
+
+// This is okay
+public void Foo()
+{
+    // Use 4 spaces over tabs
+    GD.Print("Bar");
+}
+
+// Please separate very large indentation commits from more sophisticated commits
+```
+
+### Try to avoid the use of `static`
+```cs
+public class Player
+{
+    // - Static members exist for the duration of the applications life which can 
+    // increase memory usage
+    //
+    // - Static removes the 'modularity' making testability harder and a programmer 
+    // is more prone to using a static where it should not be used
+    //
+    // - By making this lives property static, this assumes that there will only be
+    // one player
+    public static int Lives { get; set; }
+}
+```
