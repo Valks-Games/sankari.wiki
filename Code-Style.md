@@ -1,19 +1,21 @@
 ### Access modifiers, properties and fields
 ```cs
 // Variables accessed from other scripts should be public properties with the exception of Godot
-// exports as seen below
+// exports as shown below
+
 public int Property { get; }
 
-// Due to the limitations with properties and Godot exports, always use fields when using exports. 
-// Below are two examples of what is acceptable
+// Always use fields when using Godot exports due to certain limitations with properties. 
+
+// Below are two examples that are acceptable
+// Two acceptable examples appear below
 [Export] public int Width;
 [Export] int secretId;
 
-// Variables that only exist within the scope of a script should be private fields
-// Notice how the private access modifier was not added here as it is added by default
+// Variables that exist only within the scope of a script should be private fields
+// Do not add the private access modifier on fields or functions because it may cause code on the screen to exceed the width of the monitor.
 int field;
 
-// The private access modifier is not added anywhere
 void MyFunction() 
 {
   //...
