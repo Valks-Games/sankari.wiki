@@ -95,21 +95,6 @@ public partial class UIInfo : Node
 }
 ```
 
-### Indentation
-```cs
-// Do not do this
-public void Foo(){GD.Print("Bar");}
-
-// This is okay
-public void Foo()
-{
-    // Use 4 spaces over tabs
-    GD.Print("Bar");
-}
-
-// Please separate very large indentation commits from more sophisticated commits
-```
-
 ### Try to avoid the use of `static`
 ```cs
 public class Player
@@ -124,4 +109,19 @@ public class Player
     // one player which will make implementing multiplayer much harder later on
     public static int Lives { get; set; }
 }
+```
+
+### Indentation
+```cs
+// Do not do this
+public void Foo(){GD.Print("Bar");}
+
+// This is okay
+public void Foo()
+{
+    // Use 4 spaces over tabs
+    GD.Print("Bar");
+}
+
+// Please separate very large indentation commits from more sophisticated commits
 ```
