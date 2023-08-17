@@ -51,7 +51,7 @@ namespace MyProject;
 ```cs
 // Using CallDeferred on Godot functions is completely fine.
 // For my specific scenario, if CallDeferred was not used then the LineEdit grab focus would
-// not work
+// not be executed
 CallDeferred("grab_focus");
 
 // CallDeferred can also be used like this
