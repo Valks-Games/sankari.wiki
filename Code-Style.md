@@ -5,15 +5,14 @@
 
 public int Property { get; }
 
-// Always use fields when using Godot exports due to certain limitations with properties. 
-
-// Below are two examples that are acceptable
-// Two acceptable examples appear below
+// Always use fields when using Godot exports because properties can break with custom defined
+// resource types and properties with the get modifier alone cannot be done.
+// Below are two examples of what is acceptable
 [Export] public int Width;
 [Export] int secretId;
 
 // Variables that exist only within the scope of a script should be private fields
-// Do not add the private access modifier on fields or functions because it may cause code on the screen to exceed the width of the monitor.
+// Please do not add the private access modifier on private fields or functions
 int field;
 
 void MyFunction() 
@@ -24,8 +23,7 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// var is not used here because the type cannot be seen on either side of the equals sign.
-// var is not used here because the type cannot be seen on the left or right.
+// 'var' is not used here because the type cannot be seen on the right hand side of the equals sign
 var sheep = GetSheepCount();
 
 // This is okay because it is obvious that 12 is an int.
@@ -37,7 +35,7 @@ int sheep = GetSheepCount();
 
 ### Global and local usings
 ```cs
-// These are always defined in the main manager script as global usings so there is no need
+// These are always defined in the main manager script as 'global usings' so there is no need
 // to add them to every script
 using Godot;
 using System;
@@ -52,9 +50,9 @@ namespace MyProject;
 
 ### When to use `CallDeferred()` and `GUtils.WaitOneFrame()`
 ```cs
-// Using CallDeferred on Godot functions is acceptable.
-// For my specific scenario, if call deferred was not used below then the focus would not be grabbed for 
-// a LineEdit node
+// Using CallDeferred on Godot functions is completely fine.
+// For my specific scenario, if CallDeferred was not used then the LineEdit grab focus would
+// not work
 CallDeferred("grab_focus");
 
 // CallDeferred can also be used like this
@@ -63,7 +61,7 @@ CallDeferred("add_child", myChild);
 
 // If you need to CallDeferred on a user-defined function, please do the following instead.
 // My reason for this is you cannot Ctrl + Click on functions that use CallDeferred to go to 
-// the source of that function.
+// the source of the definition.
 await GUtils.WaitOneFrame(this);
 
 MyUserDefinedFunction();
@@ -71,7 +69,7 @@ MyUserDefinedFunction();
 
 ### Use C# Delegate Events over Godot Signals
 ```cs
-// My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the 
+// My reason for this is the same with CallDeferred, you cannot Ctrl + Click to go to the 
 // original definition.
 // Signals are more performant with the engine and can be seen inside the inspector but this is 
 // negligible when compared to readability.
