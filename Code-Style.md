@@ -22,7 +22,7 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// Do not do use var here because you can't see the type on the right side
+// Do not do use var here because you cannot see what the type is on the right side
 var sheep = GetSheepCount();
 
 // This is okay
