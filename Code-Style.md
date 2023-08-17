@@ -114,14 +114,14 @@ public void Foo()
 ```cs
 public class Player
 {
-    // - Static members exist for the duration of the applications life which can 
+    // Static members exist for the duration of the applications life which can 
     // increase memory usage
     //
-    // - Static removes the 'modularity' making testability harder and a programmer 
+    // Static removes the 'modularity' making testability harder and a programmer 
     // is more prone to using a static where it should not be used
     //
-    // - By making this lives property static, this assumes that there will only be
-    // one player
+    // By making this lives property static, this assumes that there will only be
+    // one player which will make implementing multiplayer much harder later on
     public static int Lives { get; set; }
 }
 ```
