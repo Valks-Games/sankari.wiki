@@ -51,7 +51,7 @@ namespace MyProject;
 ```cs
 // Using CallDeferred on Godot functions is completely fine.
 // For my specific scenario, if call deferred was not used below then the focus would not be grabbed for 
-// my LineEdit node
+// a LineEdit node
 CallDeferred("grab_focus");
 
 // CallDeferred can also be used like this
@@ -59,7 +59,7 @@ CallDeferred("grab_focus");
 CallDeferred("add_child", myChild);
 
 // If you need to CallDeferred on a user-defined function, please do the following instead.
-// My reason for this is you can't Ctrl + Click on functions that use CallDeferred to go to 
+// My reason for this is you cannot Ctrl + Click on functions that use CallDeferred to go to 
 // the source of that function.
 await GUtils.WaitOneFrame(this);
 
@@ -71,7 +71,7 @@ MyUserDefinedFunction();
 // My reason for this is the same with CallDeferred(), you cannot Ctrl + Click to go to the 
 // original definition.
 // Signals are more performant with the engine and can be seen inside the inspector but this is 
-// negligible when compared to readability for me.
+// negligible when compared to readability.
 // Below is an example of how to setup and use a C# delegate
 
 public partial class UIJob : Node
