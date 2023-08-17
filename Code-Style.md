@@ -99,7 +99,7 @@ public partial class UIInfo : Node
 ```
 
 ### Try to avoid the use of `static`
-- Static members exist for the duration of the applications life which can increase the memory usage.
+- Static members exist for the duration of the applications life which can increase memory usage
 - Static removes the 'modularity' making testability harder and a programmer is more prone to using a static where it should not be used
 
 ### Indentation
