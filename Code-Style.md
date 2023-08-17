@@ -75,21 +75,20 @@ MyUserDefinedFunction();
 public partial class UIJob : Node
 {
     // Define the event
-    public static event Action<int> RaccoonCountChanged;
+    public event Action<int> RaccoonCountChanged;
 
     void OnAddRaccoonButtonPressed()
     {
-        // raccoonCount is a private field defined above
-        // Add 1 to raccoonCount and notify all listeners that this event was fired
+        // 'raccoonCount' is a private field defined above
+        // Add 1 to 'raccoonCount' and notify all listeners that this event was fired
         RaccoonCountChanged?.Invoke(++raccoonCount);
     }
 }
 
 public partial class UIInfo : Node
 {
-    // Listen and do something when the event is fired (this can be done from any script 
-    // since the event was made static)
-    UIJob.RaccoonCountChanged += count => 
+    // Listen and do something when the event is fired
+    uiJob.RaccoonCountChanged += count => 
     {
         UpdateUI(count);
     }
