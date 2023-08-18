@@ -28,6 +28,9 @@ var sheep = GetSheepCount();
 // This is okay because it is obvious that 12 is an int.
 var sheep = 12;
 
+// This is fine as well
+int sheep = 12;
+
 // This is okay because the type is shown on the left.
 int sheep = GetSheepCount();
 
