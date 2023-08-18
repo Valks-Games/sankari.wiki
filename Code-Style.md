@@ -22,7 +22,7 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// 'var' is not used here because the type cannot be seen on the right hand side of the equals sign
+// 'var' should not be used here because the type cannot be seen on the right hand side of the equals sign
 var sheep = GetSheepCount();
 
 // This is okay because it is obvious that 12 is an int.
