@@ -30,6 +30,10 @@ var sheep = 12;
 
 // This is okay because the type is shown on the left.
 int sheep = GetSheepCount();
+
+// This is okay because 'options.Actions' returns 'Dictionary<StringName, Array<InputEvent>>'
+// which is rather a bit much to type out
+var actions = options.Actions;
 ```
 
 ### Global and local usings
