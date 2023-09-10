@@ -24,7 +24,8 @@ void MyFunction()
 ```cs
 // Always write out the entire type unless the below scenario applies
 
-// Using var here is okay because 'options.Actions' returns 'Dictionary<StringName, Array<InputEvent>>'
+// Using var here is okay because 'options.Actions' returns 
+// 'Dictionary<int, Dictionary<StringName, Array<InputEvent>>>'
 // which is rather a bit much to write out
 var actions = options.Actions;
 ```
