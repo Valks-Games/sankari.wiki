@@ -22,24 +22,11 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// 'var' should not be used here because the type cannot be seen on the right hand side of the equals sign
-var sheep = GetSheepCount();
+// Always write out the entire type unless the below scenario applies
 
-// This is okay because it is obvious that 12 is an int
-var sheep = 12;
-
-// This is preferred over the above
-int sheep = 12;
-
-// This is okay because the type is shown on the left.
-int sheep = GetSheepCount();
-
-// This is okay because 'options.Actions' returns 'Dictionary<StringName, Array<InputEvent>>'
-// which is rather a bit much to type out
+// Using var here is okay because 'options.Actions' returns 'Dictionary<StringName, Array<InputEvent>>'
+// which is rather a bit much to write out
 var actions = options.Actions;
-
-// I prefer only using var when the type is too long to write out, otherwise I write out
-// entire type everytime
 ```
 
 ### Global and local usings
