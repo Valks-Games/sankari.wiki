@@ -100,12 +100,14 @@ public class Player
     // By making this lives property static, this assumes that there will only be
     // one player which will make implementing multiplayer much harder later on
     public static int Lives { get; set; }
+
+    // The Service Provider pattern can be used to avoid static keyword
 }
 ```
 
 ### Indentation
 ```cs
-// Do not do this
+// Avoid this
 public void Foo(){GD.Print("Bar");}
 
 // This is okay
