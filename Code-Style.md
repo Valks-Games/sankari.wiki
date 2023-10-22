@@ -47,21 +47,15 @@ namespace MyProject;
 
 ### When to use `CallDeferred()` and `GUtils.WaitOneFrame()`
 ```cs
-// Using CallDeferred on Godot functions is completely fine.
-// For my specific scenario, if CallDeferred was not used then the LineEdit grab focus would
-// not be executed
-CallDeferred("grab_focus");
+// Lets say 'XYZ' is a user defined class
 
-// CallDeferred can also be used like this
-// Since AddChild() is a Godot function this is fine as well
-CallDeferred("add_child", myChild);
+XYZ.CallDeferred("...");
 
-// If you need to CallDeferred on a user-defined function, please do the following instead.
-// My reason for this is you cannot Ctrl + Click on functions that use CallDeferred to go to 
-// the source of the definition.
-await GUtils.WaitOneFrame(this);
+// The following is undesired because there is no way of using
+// nameof(FunctionName) here which means you can not ctrl click
+// on FunctionName making it tedious to find the function definition.
 
-MyUserDefinedFunction();
+// Consider waiting one frame instead or finding an alterative
 ```
 
 ### Use C# Delegate Events over Godot Signals
