@@ -89,7 +89,7 @@ public partial class UIInfo : Node
 
 ### Try to avoid the use of `static`
 ```cs
-public class Player
+public partial class Player : CharacterBody2D
 {
     // Static members exist for the duration of the applications life which can 
     // increase memory usage
@@ -101,8 +101,16 @@ public class Player
     // one player which will make implementing multiplayer much harder later on
     public static int Lives { get; set; }
 
-    // The Service Provider pattern can be used to avoid static keyword
+    // The Service Provider pattern can be used to avoid static
+    public override void _Ready()
+    {
+        Global.Services.Add(this);
+    }
 }
+
+// Then in whatever class you want to get player do
+Player player = Global.Services.Get<Player>();
+int lives = player.Lives; // of course 'Lives' is a non-static property
 ```
 
 ### Indentation
