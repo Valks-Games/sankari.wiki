@@ -87,7 +87,7 @@ public partial class UIInfo : Node
 }
 ```
 
-### Try to avoid the use of `static`
+### Completely avoid the use of `static`
 ```cs
 public partial class Player : CharacterBody2D
 {
@@ -102,9 +102,10 @@ public partial class Player : CharacterBody2D
     public static int Lives { get; set; }
 
     // The Service Provider pattern can be used to avoid static
+    // Non-persistent services are cleaned up just before the scene changes
     public override void _Ready()
     {
-        Global.Services.Add(this);
+        Global.Services.Add(this, persistent: false);
     }
 }
 
