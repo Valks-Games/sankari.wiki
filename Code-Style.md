@@ -1,3 +1,5 @@
+# This page may be out of date. I'm always changing the way I code. Please talk to me directly.
+
 ### Access modifiers, properties and fields
 ```cs
 // Variables accessed from other scripts should be public properties with the exception of Godot
