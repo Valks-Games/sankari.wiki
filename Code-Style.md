@@ -1,5 +1,12 @@
 # This page may be out of date. I'm always changing the way I code. Please talk to me directly.
 
+### Local Variable Naming Convention
+```cs
+// You may freely switch between using snake_case and camelCase, either is fine
+IEnumerable<string> full_mod_list;
+IEnumerable<string> fullModList;
+```
+
 ### Access modifiers, properties and fields
 ```cs
 // Variables accessed from other scripts should be public properties with the exception of Godot
