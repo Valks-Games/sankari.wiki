@@ -6,8 +6,8 @@
 // You may freely switch between using snake_case and camelCase, either is fine
 void MyFunction()
 {
-  IEnumerable<string> full_mod_list;
-  IEnumerable<string> fullModList;
+    IEnumerable<string> full_mod_list;
+    IEnumerable<string> fullModList;
 }
 ```
 
