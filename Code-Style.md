@@ -2,9 +2,13 @@
 
 ### Local Variable Naming Convention
 ```cs
+// The below only applies when the code is inside a function
 // You may freely switch between using snake_case and camelCase, either is fine
-IEnumerable<string> full_mod_list;
-IEnumerable<string> fullModList;
+void MyFunction()
+{
+  IEnumerable<string> full_mod_list;
+  IEnumerable<string> fullModList;
+}
 ```
 
 ### Access modifiers, properties and fields
