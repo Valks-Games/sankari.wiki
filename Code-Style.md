@@ -122,7 +122,17 @@ public partial class Player : CharacterBody2D
 
 // Then in whatever class you want to get player do
 Player player = Global.Services.Get<Player>();
+
 int lives = player.Lives; // of course 'Lives' is a non-static property
+```
+
+```cs
+// If this is too much to type out everytime you could create a helper method
+// Game.cs
+public static Player Player { get => Global.Services.Get<Player>(); }
+
+//...
+int lives = Game.Player.Lives;
 ```
 
 ### Indentation
