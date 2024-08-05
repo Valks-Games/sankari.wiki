@@ -34,11 +34,10 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// Always write out the entire type unless the below scenario applies
+// If the type is more than 40 characters in length, please make use of var
+Dictionary<int, Dictionary<StringName, Array<InputEvent>>> actions = options.Actions;
 
-// Using var here is okay because 'options.Actions' returns 
-// 'Dictionary<int, Dictionary<StringName, Array<InputEvent>>>'
-// which is rather a bit much to write out
+// Actions returns a type greater than 40 characters so we use var
 var actions = options.Actions;
 ```
 
