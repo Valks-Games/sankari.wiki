@@ -24,7 +24,6 @@ public int Property { get; }
 [Export] int secretId;
 
 // Variables that exist only within the scope of a script should be private fields
-// Please do not add the private access modifier on private fields or functions
 int field;
 
 void MyFunction() 
