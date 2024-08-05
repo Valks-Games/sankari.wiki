@@ -99,7 +99,7 @@ public partial class UIInfo : Node
 }
 ```
 
-### Completely avoid the use of `static`
+### Try to avoid the use of `static`
 ```cs
 public partial class Player : CharacterBody2D
 {
