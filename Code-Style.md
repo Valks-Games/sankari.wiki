@@ -1,5 +1,9 @@
 # This page may be out of date. I'm always changing the way I code. Please talk to me directly.
 
+### Some Quick Notes
+- Mark functions `static` when possible
+- Only use `CallDeferred()` if there is no alternative
+
 ### Local Variable Naming Convention
 ```cs
 // The below only applies when the code is inside a function
@@ -54,19 +58,6 @@ using Newtonsoft.Json;
 // As long as the namespace is defined, global usings will be included.
 // The line below is called a file-scoped namespace; notice there are no '{ }'
 namespace MyProject;
-```
-
-### When to use `CallDeferred()` and `GUtils.WaitOneFrame()`
-```cs
-// Lets say 'XYZ' is a user defined class
-
-XYZ.CallDeferred("...");
-
-// The following is undesired because there is no way of using
-// nameof(FunctionName) here which means you can not ctrl click
-// on FunctionName making it tedious to find the function definition.
-
-// Consider waiting one frame instead or finding an alterative
 ```
 
 ### Use C# Delegate Events over Godot Signals
