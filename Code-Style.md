@@ -1,19 +1,8 @@
 # This page may be out of date. I'm always changing the way I code. Please talk to me directly.
 
 ### Some Quick Notes
-- Mark functions `static` when possible
+- Mark functions `static` when possible. This way it is easier to identify functions that do not access instance data.
 - Only use `CallDeferred()` if there is no alternative
-
-### Local Variable Naming Convention
-```cs
-// The below only applies when the code is inside a function
-// You may freely switch between using snake_case and camelCase, either is fine
-void MyFunction()
-{
-    IEnumerable<string> full_mod_list;
-    IEnumerable<string> fullModList;
-}
-```
 
 ### Access modifiers, properties and fields
 ```cs
@@ -38,7 +27,7 @@ void MyFunction()
 
 ### When to use '`var`'
 ```cs
-// If the type is more than 40 characters in length, please make use of var
+// If the type is crazy long like this, please make use of var
 Dictionary<int, Dictionary<StringName, Array<InputEvent>>> actions = options.Actions;
 
 // Actions returns a type greater than 40 characters so we use var
