@@ -2,7 +2,7 @@
 
 ### Some Quick Notes
 - Mark functions `static` when possible. This way it is easier to identify functions that do not access instance data.
-- Only use `CallDeferred()` if there is no alternative
+- Only use `CallDeferred()` if there is no alternative.
 
 ### Access modifiers, properties and fields
 ```cs
