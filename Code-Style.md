@@ -1,8 +1,9 @@
 # This page may be out of date. I'm always changing the way I code. Please talk to me directly.
 
-### Some Quick Notes
+### Unorganized Notes
 - Mark functions `static` when possible. This way it is easier to identify functions that do not access instance data.
 - Only use `CallDeferred()` if there is no alternative.
+- Please read all of https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html
 
 ### Access modifiers, properties and fields
 ```cs
