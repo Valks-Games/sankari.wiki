@@ -1,26 +1,5 @@
 This document outlines the coding standards for Godot C# projects to ensure readability and maintainability. Adhering to these guidelines will help in creating a consistent and clean codebase.
 
-- [General Formatting](#1-general-formatting)
-  - [Line Endings](#11-line-endings)
-  - [Indentation](#12-indentation)
-  - [Curly Braces](#13-curly-braces)
-
-- [Naming Conventions](#2-naming-conventions)
-  - [PascalCase](#21-pascalcase)
-  - [camelCase](#22-camelcase)
-  - [Private Fields](#23-private-fields)
-
-- [Language Features](#3-language-features)
-  - [Static Functions](#31-static-functions)
-  - [CallDeferred()](#32-calldeferred)
-  - [var Keyword](#33-var-keyword)
-  - [Global Usings](#34-global-usings)
-  - [C# Delegate Events](#35-c-delegate-events)
-  - [Global Services](#36-global-services)
-
-- [Commit Practices](#4-commit-practices)
-  - [Commit Separation](#41-commit-separation)
-
 ## 1. General Formatting
 
 ### 1.1 Line Endings 📏
