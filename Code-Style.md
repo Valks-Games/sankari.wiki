@@ -1,5 +1,3 @@
-# Godot C# Code Style Guide
-
 This document outlines the coding standards for Godot C# projects to ensure readability and maintainability. Adhering to these guidelines will help in creating a consistent and clean codebase.
 
 ## 1. General Formatting
