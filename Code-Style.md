@@ -1,132 +1,112 @@
-# This page may be out of date. I'm always changing the way I code. Please talk to me directly.
+# Godot C# Code Style Guide
 
-### Unorganized Notes
-- Mark functions `static` when possible. This way it is easier to identify functions that do not access instance data.
-- Only use `CallDeferred()` if there is no alternative.
-- Please read all of https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html
+This document outlines the coding standards for Godot C# projects to ensure readability and maintainability. Adhering to these guidelines will help in creating a consistent and clean codebase.
 
-### Access modifiers, properties and fields
-```cs
-// Variables accessed from other scripts should be public properties with the exception of Godot
-// exports as shown below
-public int Property { get; }
+## 1. General Formatting
 
-// Always use fields when using Godot exports because properties can break with custom defined
-// resource types and properties with the get modifier alone cannot be done.
-// Below are two examples of what is acceptable
-[Export] public int Width;
-[Export] int secretId;
+### 1.1 Line Endings 📏
+- **Use Line Feed (LF) characters** to break lines. Avoid using Carriage Return + Line Feed (CRLF) or Carriage Return (CR) characters.
+  - **Rationale**: LF is the standard for Unix-based systems, including Linux and macOS, which are commonly used in development environments.
 
-// Variables that exist only within the scope of a script should be private fields
-int field;
+### 1.2 Indentation 🧱
+- **Use 4 spaces** for indentation instead of tabs.
+  - **Rationale**: Consistent indentation enhances readability and avoids issues with different tab settings across editors.
 
-void MyFunction() 
+### 1.3 Curly Braces 🪢
+- **Always expand curly braces** for blocks of code.
+  - **Rationale**: Expanded braces improve readability and reduce the likelihood of introducing bugs with misplaced braces.
+
+```csharp
+if (condition)
 {
-  //...
+    // Code here
 }
 ```
 
-### When to use '`var`'
-```cs
-// If the type is crazy long like this, please make use of var
-Dictionary<int, Dictionary<StringName, Array<InputEvent>>> actions = options.Actions;
+## 2. Naming Conventions
 
-// Actions returns a type greater than 40 characters so we use var
-var actions = options.Actions;
-```
+### 2.1 PascalCase 🅿️
+- **Use PascalCase** for namespaces, type names, and member-level identifiers (methods, properties, constants, events).
+  - **Rationale**: PascalCase is a standard convention in C# that makes it easy to distinguish between different levels of identifiers.
 
-### Global and local usings
-```cs
-// These are always defined in the main manager script as 'global usings' so there is no need
-// to add them to every script
-using Godot;
-using System;
+```csharp
+namespace MyNamespace;
 
-// Some usings should be local as they are specific to a file
-using Newtonsoft.Json;
-
-// As long as the namespace is defined, global usings will be included.
-// The line below is called a file-scoped namespace; notice there are no '{ }'
-namespace MyProject;
-```
-
-### Use C# Delegate Events over Godot Signals
-```cs
-// My reason to use C# Delegate Events over Godot Signals is the same with CallDeferred, 
-// you cannot Ctrl + Click to go to the original definition.
-// Below is an example of how to setup and use a C# delegate
-
-public partial class UIJob : Node
+public class MyClass
 {
-    // Define the event
-    public event Action<int> RaccoonCountChanged;
+    public const int MyConstant = 10;
+    public event EventHandler MyEvent;
+    public void MyMethod() { }
+    public int MyProperty { get; set; }
+}
+```
 
-    void OnAddRaccoonButtonPressed()
+### 2.2 camelCase 🐪
+- **Use camelCase** for local variables and method arguments.
+  - **Rationale**: camelCase is standard for local scope identifiers, making it clear that these are not publicly accessible.
+
+```csharp
+void MyMethod(int myArgument)
+{
+    int myLocalVariable = myArgument + 10;
+}
+```
+
+### 2.3 Private Fields 🔒
+- **Use camelCase** for private fields, prefixed with an underscore.
+  - **Rationale**: This convention helps in distinguishing private fields from other identifiers.
+
+```csharp
+public class MyClass
+{
+    private int _myPrivateField;
+}
+```
+
+## 3. Language Features
+
+### 3.1 Static Functions 🛡️
+- **Mark functions static when possible**. This makes it easier to identify functions that do not access instance data.
+  - **Rationale**: Static functions are easier to test and understand since they do not depend on instance state.
+
+```csharp
+public static class MathUtils
+{
+    public static int Add(int a, int b)
     {
-        // 'raccoonCount' is a private field defined above
-        // Add 1 to 'raccoonCount' and notify all listeners that this event was fired
-        RaccoonCountChanged?.Invoke(++raccoonCount);
+        return a + b;
     }
 }
-
-public partial class UIInfo : Node
-{
-    // Listen and do something when the event is fired
-    uiJob.RaccoonCountChanged += count => 
-    {
-        UpdateUI(count);
-    }
-}
 ```
 
-### Try to avoid the use of `static`
-```cs
-public partial class Player : CharacterBody2D
-{
-    // Static members exist for the duration of the applications life which can 
-    // increase memory usage
-    //
-    // Static removes the 'modularity' making testability harder and a programmer 
-    // is more prone to using a static where it should not be used
-    //
-    // By making this lives property static, this assumes that there will only be
-    // one player which will make implementing multiplayer much harder later on
-    public static int Lives { get; set; }
+### 3.2 CallDeferred() ⏳
+- **Only use `CallDeferred()` if there is no alternative**.
+  - **Rationale**: `CallDeferred()` can lead to less predictable behavior and should be avoided unless absolutely necessary.
 
-    // The Service Provider pattern can be used to avoid static
-    // Non-persistent services are cleaned up just before the scene changes
-    public override void _Ready()
-    {
-        Global.Services.Add(this, persistent: false);
-    }
-}
+### 3.3 var Keyword 🔍
+- **Avoid using `var`** except when the type name is extremely long.
+  - **Rationale**: Explicit type names improve readability and maintainability.
 
-// Then in whatever class you want to get player do
-Player player = Global.Services.Get<Player>();
+### 3.4 Global Usings 🌍
+- **Do not include local `using` directives** if they are already defined by global `using` directives.
+  - **Rationale**: This reduces redundancy and keeps the code cleaner.
 
-int lives = player.Lives; // of course 'Lives' is a non-static property
+### 3.5 C# Delegate Events 🎟️
+- **Always use C# delegate events** over Godot signals.
+  - **Rationale**: C# delegate events are more idiomatic and integrate better with C#'s type system.
+
+```csharp
+public event Action MyEvent;
 ```
 
-```cs
-// If this is too much to type out everytime you could create a helper method
-// Game.cs
-public static Player Player { get => Global.Services.Get<Player>(); }
+### 3.6 Global Services 🌐
+- **Make use of `Global.Services.Add(this, persistent: false)` and `Global.Services.Get<T>()`** as a replacement for using the `static` keyword everywhere.
+  - **Rationale**: This approach promotes better dependency management and reduces the reliance on static state.
 
-//...
-int lives = Game.Player.Lives;
-```
+## 4. Commit Practices
 
-### Indentation
-```cs
-// Avoid this
-public void Foo(){GD.Print("Bar");}
+### 4.1 Commit Separation 🧩
+- **Separate very large indentation commits** from more sophisticated commits.
+  - **Rationale**: This helps in reviewing changes more effectively and avoids mixing formatting changes with functional changes.
 
-// This is okay
-public void Foo()
-{
-    // Use 4 spaces over tabs
-    GD.Print("Bar");
-}
-
-// Please separate very large indentation commits from more sophisticated commits
-```
+By following these guidelines, you can ensure that your Godot C# projects are readable, maintainable, and consistent. 🌟
