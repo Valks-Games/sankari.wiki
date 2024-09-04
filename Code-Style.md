@@ -112,6 +112,22 @@ public partial class Main : Node
 - **Make use of `Global.Services.Add(this, persistent: false)` and `Global.Services.Get<T>()`** as a replacement for using the `static` keyword everywhere.
   - **Rationale**: This approach promotes better dependency management and reduces the reliance on static state.
 
+### 3.7 Explicit Private Modifiers 🔒
+- **Always specify the `private` access modifier for fields and methods**.
+  - **Rationale**: Being explicit about the access level enhances readability and ensures clarity in the codebase.
+
+```csharp
+public class MyClass
+{
+    private int myPrivateField;
+
+    private void PrivateMethod()
+    {
+        
+    }
+}
+```
+
 ## 4. Commit Practices
 
 ### 4.1 Commit Separation 🧩
