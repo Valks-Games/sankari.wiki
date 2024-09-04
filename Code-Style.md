@@ -17,6 +17,17 @@ if (condition)
 }
 ```
 
+### 1.3 Using Directives 📦
+- **Place `using` directives above the file-scoped namespace declaration**.
+  - **Rationale**: This convention improves readability by clearly separating the external dependencies from the internal namespace structure.
+
+```csharp
+using System.IO;
+using System.Reflection;
+
+namespace MyNamespace;
+```
+
 ## 2. Naming Conventions
 
 ### 2.1 PascalCase 🅿️
