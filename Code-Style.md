@@ -2,17 +2,13 @@ This document outlines the coding standards for Godot C# projects to ensure read
 
 ## 1. General Formatting
 
-### 1.1 Line Endings 📏
-- **Use Line Feed (LF) characters** to break lines. Avoid using Carriage Return + Line Feed (CRLF) or Carriage Return (CR) characters.
-  - **Rationale**: LF is the standard for Unix-based systems, including Linux and macOS, which are commonly used in development environments.
-
-### 1.2 Indentation 🧱
+### 1.1 Indentation 🧱
 - **Use 4 spaces** for indentation instead of tabs.
   - **Rationale**: Consistent indentation enhances readability and avoids issues with different tab settings across editors.
 
-### 1.3 Curly Braces 🪢
+### 1.2 Curly Braces 🪢
 - **Always expand curly braces** for blocks of code.
-  - **Rationale**: Expanded braces improve readability and reduce the likelihood of introducing bugs with misplaced braces.
+  - **Rationale**: Expanded braces improve readability
 
 ```csharp
 if (condition)
