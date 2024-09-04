@@ -36,24 +36,13 @@ public class MyClass
 ```
 
 ### 2.2 camelCase 🐪
-- **Use camelCase** for local variables and method arguments.
+- **Use camelCase** for private fields, local variables and method arguments.
   - **Rationale**: camelCase is standard for local scope identifiers, making it clear that these are not publicly accessible.
 
 ```csharp
 void MyMethod(int myArgument)
 {
     int myLocalVariable = myArgument + 10;
-}
-```
-
-### 2.3 Private Fields 🔒
-- **Use camelCase** for private fields, prefixed with an underscore.
-  - **Rationale**: This convention helps in distinguishing private fields from other identifiers.
-
-```csharp
-public class MyClass
-{
-    private int _myPrivateField;
 }
 ```
 
@@ -78,7 +67,7 @@ public static class MathUtils
   - **Rationale**: `CallDeferred()` can lead to less predictable behavior and should be avoided unless absolutely necessary.
 
 ### 3.3 var Keyword 🔍
-- **Avoid using `var`** except when the type name is extremely long.
+- **Use explicit types everywhere** except when the type name is extremely long.
   - **Rationale**: Explicit type names improve readability and maintainability.
 
 ### 3.4 Global Usings 🌍
@@ -90,7 +79,22 @@ public static class MathUtils
   - **Rationale**: C# delegate events are more idiomatic and integrate better with C#'s type system.
 
 ```csharp
-public event Action MyEvent;
+public partial class Player : Node
+{
+    public event Action<int> OnHealthChanged;
+
+    public void ChangeHealth(int newHealth) => OnHealthChanged?.Invoke(newHealth);
+}
+
+public partial class Main : Node
+{
+    public override void _Ready()
+    {
+        Player player = GetNode<Player>("Player");
+        player.OnHealthChanged += newHealth => GD.Print($"Health: {newHealth}");
+        player.ChangeHealth(100);
+    }
+}
 ```
 
 ### 3.6 Global Services 🌐
