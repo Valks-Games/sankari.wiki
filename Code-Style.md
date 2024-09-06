@@ -81,11 +81,7 @@ public static class MathUtils
 - **Use explicit types everywhere** except when the type name is extremely long.
   - **Rationale**: Explicit type names improve readability and maintainability.
 
-### 3.4 Global Usings 🌍
-- **Do not include local `using` directives** if they are already defined by global `using` directives.
-  - **Rationale**: This reduces redundancy and keeps the code cleaner.
-
-### 3.5 C# Delegate Events 🎟️
+### 3.4 C# Delegate Events 🎟️
 - **Always use C# delegate events** over Godot signals.
   - **Rationale**: C# delegate events are more idiomatic and integrate better with C#'s type system.
 
